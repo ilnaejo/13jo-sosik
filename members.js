@@ -10,7 +10,7 @@ var people = [
   { n: '새살닥터', t: '한의원 원장', ig: 'saesal.doctor', bl: 'soso_damdam' },
   { n: '남기자', t: 'AI 소식·생각 글', ig: 'kmpark_director', bl: 'cavin7126' },
   { n: '밍키짱', t: '다이어트·필라테스', ig: 'minky.zzang' },
-  { n: '빛나는그녀', t: '첫 게시물 업로드', ig: 'myttlov2s' },
+  { n: '빛나는그녀', t: '첫 게시물 업로드', ig: 'dasi_pium' },
   { n: '차곡희', t: 'AI 콘텐츠', ig: 'chagok.hee' },
   { n: '으네', t: 'B2B 패키지 제작', ig: 'cays.kr' },
   { n: '웰띠마마', t: '건강·식단 기록', ig: 'myglowspot' },
