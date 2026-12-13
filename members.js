@@ -14,6 +14,6 @@ var people = [
   { n: '차곡희', t: 'AI 콘텐츠', ig: 'chagok.hee' },
   { n: '으네', t: 'B2B 패키지 제작', ig: 'cays.kr' },
   { n: '웰띠마마', t: '건강·식단 기록', ig: 'myglowspot' },
-  { n: 'yuls(율스)', t: '몸과 마음·명상', ig: '' },
+  { n: 'yuls(율스)', t: '몸과 마음·명상', ig: 'within.day' },
   { n: '리안', t: '계정 준비 중', ig: '' }
 ];
